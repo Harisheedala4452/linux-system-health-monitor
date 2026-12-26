@@ -1,0 +1,6 @@
+{
+  "max_load_1m": 4.0,
+  "max_memory_used_pct": 90.0,
+  "max_disk_used_pct": 90.0,
+  "disk_path": "/"
+}

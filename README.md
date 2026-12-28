@@ -27,3 +27,6 @@ Tests use mocked/sample `/proc` content, so they pass on any OS.
 ## Skills demonstrated
 Python, Bash, Linux `/proc` parsing, threshold/alert logic, JSON reporting,
 exit codes for automation, unit testing with mocks/fixtures.
+
+## Status (Dec 28, 2026)
+Local demo project with synthetic data; not deployed anywhere. Unit tests verified locally Dec 28, 2026: 6/6 pass (`python3 -m unittest discover -s tests -v`). GitHub Actions CI workflow (`.github/workflows/ci.yml`) added Dec 28; first GitHub run pending push.
